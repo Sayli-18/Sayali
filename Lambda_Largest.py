@@ -1,0 +1,7 @@
+largest = lambda a, b, c: max(a, b, c)
+
+x = int(input("Enter first number: "))
+y = int(input("Enter second number: "))
+z = int(input("Enter third number: "))
+
+print("Largest =", largest(x, y, z))
